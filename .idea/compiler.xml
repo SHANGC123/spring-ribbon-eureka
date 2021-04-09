@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="eureka_register_service" />
+        <module name="ribbon_service_a" />
+        <module name="ribbon_customer" />
+        <module name="ribbon_service_b" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="eureka_register_service" target="1.8" />
+      <module name="ribbon_customer" target="1.8" />
+      <module name="ribbon_service_a" target="1.8" />
+      <module name="ribbon_service_b" target="1.8" />
+      <module name="spring-ribbon-eureka" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="eureka_register_service" options="-parameters" />
+      <module name="ribbon_customer" options="-parameters" />
+      <module name="ribbon_service_a" options="-parameters" />
+      <module name="ribbon_service_b" options="-parameters" />
+      <module name="spring-ribbon-eureka" options="" />
+    </option>
+  </component>
+</project>
