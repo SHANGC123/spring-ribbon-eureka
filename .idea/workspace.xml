@@ -2,42 +2,26 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="f5f43c2b-db4d-489f-b29b-5b2800285d6b" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/src/main/java/com/example/project/EurekaRegisterServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka_register_service/src/test/java/com/example/project/EurekaRegisterServiceApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/main/java/com/example/project/RibbonCustomerApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/test/java/com/example/project/RibbonCustomerApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/src/main/java/com/example/project/RibbonServiceAApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_a/src/test/java/com/example/project/RibbonServiceAApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/src/main/java/com/example/project/RibbonServiceBApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ribbon_service_b/src/test/java/com/example/project/RibbonServiceBApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-ribbon-eureka.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/main/java/com/example/project/controller/TestController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/main/java/com/example/project/service/TestService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ribbon_customer/src/main/java/com/example/project/service/impl/TestServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ribbon_service_a/src/main/java/com/example/project/controller/TestController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ribbon_service_b/src/main/java/com/example/project/controller/TestController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ribbon_customer/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/ribbon_customer/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -64,6 +48,11 @@
     <property name="node.js.selected.package.stylelint" value="" />
     <property name="settings.editor.selected.configurable" value="preferences.fileTypes" />
   </component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.project.controller" />
+    </key>
+  </component>
   <component name="RunDashboard">
     <option name="ruleStates">
       <list>
@@ -76,7 +65,7 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.EurekaRegisterServiceApplication">
+  <component name="RunManager" selected="Spring Boot.RibbonCustomerApplication">
     <configuration name="EurekaRegisterServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
       <module name="eureka_register_service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.project.EurekaRegisterServiceApplication" />
@@ -113,7 +102,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1617934717399</updated>
-      <workItem from="1617934719667" duration="3870000" />
+      <workItem from="1617934719667" duration="10628000" />
     </task>
     <servers />
   </component>
@@ -130,5 +119,16 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/ribbon_customer/src/main/java/com/example/project/service/impl/TestServiceImpl.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

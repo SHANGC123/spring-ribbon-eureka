@@ -1,3 +1,5 @@
+project:
+  service-url: http://test-service/hello
 spring:
   application:
     name: ribbon-consumer
